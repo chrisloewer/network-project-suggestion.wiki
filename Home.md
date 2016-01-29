@@ -4,7 +4,7 @@ This project is an exploration into the realm of home automation for the Network
 
 ### Current Assignments
 
-###### Chris & Randy
+###### Chris and Randy
 Map out circuit
 Figure out what size Triac and resistor
 Order parts
