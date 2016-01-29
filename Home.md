@@ -4,12 +4,10 @@ This project is an exploration into the realm of home automation for the Network
 
 ### Current Assignments
 
-###### Chris
-Explore ways to digitally flip an AC power source on and off
-Plan out project
-
-###### Randy
-Explore how to keep track of devices - basically our own ARP table
+###### Chris & Randy
+Map out circuit
+Figure out what size Triac and resistor
+Order parts
 
 ###### Sam
-Explore other possibilities other than a rPi for doing what we need (receiving a signal, and toggling dc voltage output)
+Toggle Arduino DC out from script
