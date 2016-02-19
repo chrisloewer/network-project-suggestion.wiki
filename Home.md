@@ -4,10 +4,12 @@ This project is an exploration into the realm of home automation for the Network
 
 ### Current Assignments
 
-###### Chris and Randy
-Map out circuit
-Figure out what size Triac and resistor
-Order parts
+###### Randy
+Test circuit with an actual lamp
+Ensure that circuit does not get unusually hot or explode after being used for a while
+
+###### Chris
+Create simple web server to use for remote control
 
 ###### Sam
 Toggle Arduino DC out from script
