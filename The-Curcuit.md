@@ -1,6 +1,5 @@
 ###  Consists Of:
 One triac - 600V, 35A (http://www.amazon.com/gp/product/B0087YQPY6?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00)
-
 One resistor - 300 Ohms
 One AA battery
 One lamp
