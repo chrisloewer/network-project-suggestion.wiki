@@ -21,4 +21,4 @@
 
 ## Class Diagram
 
-![Class Diagram](http://i.imgur.com/8zBUrib.png)
+![Class Diagram](http://i.imgur.com/x0zixA0.png)
