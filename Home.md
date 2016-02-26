@@ -5,11 +5,10 @@ This project is an exploration into the realm of home automation for the Network
 ### Current Assignments
 
 ###### Randy
-Test circuit with an actual lamp
-Ensure that circuit does not get unusually hot or explode after being used for a while
+Finish building circuit out of new materials. Test circuit to ensure proper voltage and toggling of the triac. Work on solution statement.
 
 ###### Chris
-Create simple web server to use for remote control
+Make references page. Get web app to be able to toggle Arduino power out. Work on web app documentation.
 
 ###### Sam
-Toggle Arduino DC out from script
+Create new problem statement. Get web app to be able to toggle Arduino power out.
