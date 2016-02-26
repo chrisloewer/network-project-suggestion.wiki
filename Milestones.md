@@ -28,3 +28,10 @@
  - View status of multiple power sources
  - Name the difference power sources
  - Toggle power source
+
+## Timeline
+
+ - Documentation consisting of problem statement, proposed solution, and literature review (End of February)
+ - Work Journals (March)
+ - Assessment of Results (April)
+ - Write up final report (Last Week of April)
