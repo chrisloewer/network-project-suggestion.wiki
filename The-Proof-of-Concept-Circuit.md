@@ -1,6 +1,6 @@
 ###  Consists Of:
 * One [Triac](http://www.amazon.com/gp/product/B0087YQPY6?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) - 600V, 35A   
-* One AA battery/One Arduino Yun (DC power source 
+* One AA battery/One Arduino Yun (DC power source)
 * One lamp
 * One 750 mA fuse  
 * 120V AC power source
