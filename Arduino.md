@@ -3,16 +3,21 @@
 The arduino is currently set to toggle 3 different power out plugs.  Each of these is considered a different device and is controlled with a different path.
 
 The path is formatted like so:
-```ip_address/arduino/device_num/status
-device_num: 1..3
+```
+ip_address/arduino/device_num/status
+```
+device_num: 1..3  
 status: on/off
 
 Example to turn device number 1 on:
-```http://192.168.1.5/arduino/1/on
+```
+http://192.168.1.5/arduino/1/on
+```
 
+
+### Resources
 
 ***
-
 
 My comparison doc: https://docs.google.com/spreadsheets/d/1zISLEDiecgLLKRbkLqFkXFNZM5NrOvZ3HDUhztG6IeU/edit?usp=sharing
 ____________________________________________________________________________________________________________________
