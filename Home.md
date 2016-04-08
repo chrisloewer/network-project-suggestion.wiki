@@ -5,10 +5,10 @@ This project is an exploration into the realm of home automation for the Network
 ### Current Assignments
 
 ###### Randy
-Finish building circuit out of new materials. Test circuit to ensure proper voltage and toggling of the triac. Work on solution statement.
+Solder the Arduino power supply into the circuit. Add to and organize the Wiki and the milestones. Stress test the circuit.
 
 ###### Chris
-Make references page. Get web app to be able to toggle Arduino power out. Work on web app documentation.
+Switch app to use a configuration file instead of local storage.
 
 ###### Sam
-Create new problem statement. Get web app to be able to toggle Arduino power out.
+Look at feasibility of using a Pi instead of an Arduino to bring down the cost. Start on the project report.
