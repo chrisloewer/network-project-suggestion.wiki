@@ -11,7 +11,7 @@
 This circuit was created based on our earlier proof of concept. It contains three copies of our earlier circuit and is able to individually toggle power to three different extension cords from our mobile application. The wires have been soldered together to make it safer and more permanent. This will most likely be the final iteration of our circuit for the purpose of this project.
 
 ### Current Status:
-The circuit is completely put together and each of the individual three parts has been confirmed to work with a battery as the DC power source.
+The circuit is fully functional with the Arduino and the mobile app. All major milestones have been completed.
 
 ### Next Steps:
-Ensure that all three extension cords can be toggled using the same Arduino.
+Possibly solder the Arduino power supply into the circuit.
