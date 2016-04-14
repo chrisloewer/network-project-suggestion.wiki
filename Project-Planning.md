@@ -9,6 +9,3 @@ This can be bought (and possibly made?)
 This seems to be the best option
 
 ![](http://i.imgur.com/cGVD1Jz.png)
-
-### Network Technology
-Radio as an alternative to wifi?
