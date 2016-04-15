@@ -1,4 +1,4 @@
-## Assemble Materials (Complete)
+## Gather Materials (Complete)
  - Determine the specs needed for the triac
  - Determine the size of the wire
  - Determine the rating for the resistor
