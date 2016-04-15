@@ -8,7 +8,7 @@ Create a simple system where several individual power sources can be turned on a
 
 ###### Smart Power Strips
 
-A Raspberry Pi has pins with power out meaning that it would be possible to flip a switch with a relay. This would take some research to figure out, but it would be possible. It is also possible to connect a pi to a network.
+An Arduino has pins with power out meaning that it would be possible to flip a switch with a relay. This would take some research to figure out, but it would be possible. It is also possible to connect an Arduino to a network.
 
 ###### Central Server
 
@@ -24,7 +24,7 @@ Outline of some of the possible pain points (risks) to overcome
 
 ###### Turn power strip on/off
 
-Figure out how to wire up a Raspberry Pi or similar device to turn a power strip on or off on command.
+Figure out how to wire up an Arduino or similar device to turn a power strip on or off on command.
 
 ###### Keep track of IP addresses
 
