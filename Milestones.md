@@ -12,7 +12,10 @@
  - Completed February 29, 2016
 
 ## Create Mobile Application (Complete)
- - Completed 
+ - Can toggle each instance of the circuit
+ - Simple interface with the ability to add devices
+ - Communicates directly with the Arduino
+ - Completed March 11, 2016
 
 ## Toggle AC Power with Arduino (Complete)
  - Replace the battery with an Arduino
