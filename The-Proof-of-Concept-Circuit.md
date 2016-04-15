@@ -6,6 +6,8 @@
 * 120V AC power source
 * Put together with 12 gauge wire and alligator clips
 
+![](http://i.imgur.com/cGVD1Jz.png)
+
 ### About:
 The circuit as outlined on the planning page has been built with a few small adjustments to meet our specific needs and hardware. It was found that a resistor was not needed, so it was removed from the design. A small fuse was added to protect the DC power source from any accidental surges that could occur. This part of the project was a struggle since it was being worked on by two programmers with nearly no experience in working with electricity, but we had it built and fully functional within a few days. It is able to turn a lamp on and off using the mobile application we created.
 
