@@ -21,10 +21,6 @@ App sends request to arduino instead of going through server
   - This forces app to be on the same network as arduino instead of having the server on the same network
   - Potential to be changed if time is available
 
-## Timeline
-
-![Timeline](http://i.imgur.com/VdSlohj.png)
-
 ## Class Diagram
 
 ![Class Diagram](http://i.imgur.com/x0zixA0.png)
