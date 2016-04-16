@@ -34,7 +34,6 @@
  - Completed April 8, 2016
 
 ## Prototype Refinement (in progress)
- - Solder Arduino power source into the circuit
  - Close up the box
 
 ## Complete Documentation (in progress)
