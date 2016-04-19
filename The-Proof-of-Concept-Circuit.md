@@ -15,8 +15,8 @@ The circuit as outlined on the planning page has been built with a few small adj
 This circuit has served its purpose and is no longer used by our team.
 
 Some demo videos:
-![Powered by a battery](https://www.youtube.com/watch?v=orQqY1jkZaU)
-![Powered by an Arduino](https://www.youtube.com/watch?v=AirGImbi8k4)
+[Powered by a battery](https://www.youtube.com/watch?v=orQqY1jkZaU)
+[Powered by an Arduino](https://www.youtube.com/watch?v=AirGImbi8k4)
 
 ![](http://i.imgur.com/D0gC47B.jpg)
 
