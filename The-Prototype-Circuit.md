@@ -13,5 +13,8 @@ This circuit was created based on our earlier proof of concept. It contains thre
 ### Current Status:
 The circuit is fully functional with the Arduino and the mobile app. All major milestones have been completed.
 
+Some demos:
+* [Before the casing was complete](https://www.youtube.com/watch?v=_ojbtf28v0g)
+
 ### Next Steps:
-Possibly solder the Arduino power supply into the circuit.
+Close up the box
