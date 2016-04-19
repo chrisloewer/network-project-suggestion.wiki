@@ -14,4 +14,8 @@ The circuit as outlined on the planning page has been built with a few small adj
 ### Current Status:
 This circuit has served its purpose and is no longer used by our team.
 
+![](http://i.imgur.com/D0gC47B.jpg)
 
+![](http://i.imgur.com/ajv2WEv.jpg)
+
+![](http://i.imgur.com/OuITPFp.jpg)
