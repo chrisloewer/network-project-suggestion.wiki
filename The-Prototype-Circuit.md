@@ -16,5 +16,9 @@ The circuit is fully functional with the Arduino and the mobile app. All major m
 Some demos:
 * [Before the casing was complete](https://www.youtube.com/watch?v=_ojbtf28v0g)
 
+![](http://i.imgur.com/tq2XWSP.jpg)
+![](http://i.imgur.com/9wNL4XN.jpg)
+![](http://i.imgur.com/h79oBKE.jpg)
+
 ### Next Steps:
 Close up the box
