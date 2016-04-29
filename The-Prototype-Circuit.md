@@ -3,6 +3,7 @@
 * One Arduino Yun (DC power source)
 * A 120V AC power source
 * Three extension cords
+* A tiny breadboard
 * A wooden box to contain the circuit
 * Lots of electrical tape
 * Put together with soldered 12 gauge wire
