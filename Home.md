@@ -4,11 +4,4 @@ This project is an exploration into the realm of home automation for the Network
 
 ### Current Assignments
 
-###### Randy
-Solder the Arduino power supply into the circuit. Add to and organize the Wiki and the milestones. Stress test the circuit.
-
-###### Chris
-Switch app to use a configuration file instead of local storage.
-
-###### Sam
-Look at feasibility of using a Pi instead of an Arduino to bring down the cost. Start on the project report.
+The class has ended and this project is not being actively worked on.
