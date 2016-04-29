@@ -16,7 +16,7 @@ The circuit is fully functional with the Arduino and the mobile app. All major m
 
 Some demos:
 * [Before the casing was complete](https://www.youtube.com/watch?v=_ojbtf28v0g)
-* [Final presentation for the class]()
+* [Final presentation for the class](https://youtu.be/onX77ko8GBc)
 
 ![](http://i.imgur.com/h79oBKE.jpg)
 ![](http://i.imgur.com/MajLgdD.jpg)
